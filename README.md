@@ -1,3 +1,5 @@
+<!-- This README provides documentation for the Caribbean Franchise, Inc. corporate website -->
+
 # Caribbean Franchise, Inc. - Official Website
 
 A modern, fully-featured corporate website for **Caribbean Franchise, Inc.**, Puerto Rico's leading multi-unit franchise operator managing 24+ quick-service restaurant locations across the island.
