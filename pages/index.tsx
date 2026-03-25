@@ -46,7 +46,7 @@ export default function Home() {
 
       <Navigation scrollToSection={scrollToSection} isHomePage={true} />
 
-      <main className="overflow-hidden">
+      <main className="min-h-screen overflow-hidden bg-pink-100">
         <HeroSection 
           companyName={company.name}
           description={company.description}
