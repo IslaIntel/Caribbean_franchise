@@ -3,13 +3,12 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 
 interface HeroSectionProps {
-  companyName: string
   description: string
   founded: string
   territory: string
 }
 
-export default function HeroSection({ companyName, description, founded, territory }: HeroSectionProps) {
+export default function HeroSection({ description, founded, territory }: HeroSectionProps) {
   return (
     <section className="text-white py-32 px-6 relative overflow-hidden" style={{ backgroundColor: '#00964B' }}>
       {/* Background pattern/texture */}
@@ -32,7 +31,7 @@ export default function HeroSection({ companyName, description, founded, territo
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-tight tracking-tight"
           >
-            {companyName}
+            hello world
           </motion.h1>
           
           {/* Subtitle - Enhanced Typography */}
