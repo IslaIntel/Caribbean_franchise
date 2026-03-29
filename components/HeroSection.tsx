@@ -11,7 +11,7 @@ interface HeroSectionProps {
 
 export default function HeroSection({ companyName, description, founded, territory }: HeroSectionProps) {
   return (
-    <section className="text-white py-32 px-6 relative overflow-hidden" style={{ backgroundColor: '#00964B' }}>
+    <section className="text-white py-32 px-6 relative overflow-hidden bg-red-600">
       {/* Background pattern/texture */}
       <div className="absolute inset-0 bg-black bg-opacity-10"></div>
       <div className="absolute inset-0" style={{
