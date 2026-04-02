@@ -28,7 +28,7 @@ export default function Footer({ companyName, addresses, social }: FooterProps) 
   const officeAddress = addresses.find(addr => addr.type === 'office') || addresses[1]
 
   return (
-    <footer id="contact" className="bg-gradient-to-br from-gray-900 to-black text-white relative overflow-hidden">
+    <footer id="contact" className="bg-gradient-to-br from-blue-900 to-blue-950 text-white relative overflow-hidden">
       {/* Background pattern */}
       <div className="absolute inset-0" style={{
         backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
