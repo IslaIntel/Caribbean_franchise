@@ -1,5 +1,6 @@
 'use client'
 import { motion } from 'framer-motion'
+import Link from 'next/link'
 
 interface ServicesSectionProps {
   services: string[]
@@ -169,7 +170,7 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <a
+            <Link
               href="/contactos"
               className="inline-flex items-center px-10 py-5 text-white font-bold text-lg rounded-2xl transition-all duration-300 shadow-2xl hover:shadow-3xl"
               style={{ backgroundColor: '#00964B' }}
@@ -178,7 +179,7 @@ export default function ServicesSection({ services }: ServicesSectionProps) {
               <svg className="ml-3 w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
-            </a>
+            </Link>
           </motion.div>
         </motion.div>
       </div>
