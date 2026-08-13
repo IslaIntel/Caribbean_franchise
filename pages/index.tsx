@@ -55,7 +55,7 @@ export default function Home() {
         />
         
         {/* Enhanced CTA Section */}
-        <section className="py-20" style={{ backgroundColor: '#DCE4E7' }}>
+        <section className="py-20" style={{ backgroundColor: '#F97316' }}>
           <div className="max-w-4xl mx-auto px-6 text-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
