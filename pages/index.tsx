@@ -48,7 +48,6 @@ export default function Home() {
 
       <main className="overflow-hidden">
         <HeroSection 
-          companyName={company.name}
           description={company.description}
           founded={company.founded}
           territory={company.headquarters.territory}
