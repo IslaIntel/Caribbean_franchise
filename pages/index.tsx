@@ -44,9 +44,10 @@ export default function Home() {
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
       </Head>
 
-      <Navigation scrollToSection={scrollToSection} isHomePage={true} />
+      <div className="min-h-screen bg-red-600">
+        <Navigation scrollToSection={scrollToSection} isHomePage={true} />
 
-      <main className="overflow-hidden">
+        <main className="overflow-hidden bg-red-600">
         <HeroSection 
           companyName={company.name}
           description={company.description}
@@ -55,7 +56,7 @@ export default function Home() {
         />
         
         {/* Enhanced CTA Section */}
-        <section className="py-20" style={{ backgroundColor: '#DCE4E7' }}>
+        <section className="py-20 bg-red-600">
           <div className="max-w-4xl mx-auto px-6 text-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -64,12 +65,12 @@ export default function Home() {
               viewport={{ once: true }}
               className="space-y-8"
             >
-              <h2 className="text-3xl sm:text-4xl font-black text-gray-900">
+              <h2 className="text-3xl sm:text-4xl font-black text-white">
                 Descubre Todo Sobre
                 <br />
-                <span style={{ color: '#1F5198' }}>Caribbean Franchise</span>
+                <span className="text-red-100">Caribbean Franchise</span>
               </h2>
-              <p className="text-xl text-gray-600 leading-relaxed">
+              <p className="text-xl text-red-100 leading-relaxed">
                 Haz click en cualquiera de estos para explorar quiénes somos, lo que ofrecemos y cómo unirte a nuestro equipo
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-8">
@@ -131,7 +132,8 @@ export default function Home() {
           addresses={company.headquarters.addresses}
           social={social}
         />
-      </main>
+        </main>
+      </div>
     </>
   )
 } 
